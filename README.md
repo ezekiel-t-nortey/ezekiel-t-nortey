@@ -4,11 +4,11 @@
 
 I'm a software developer passionate about building practical software solutions that solve real-world problems.
 
-I enjoy developing web applications, backend services, and desktop applications, with a particular interest in backend engineering, software architecture, API development, and database design.
+I enjoy developing backend services, APIs, web applications, and desktop applications. My interests include backend engineering, software architecture, API development, and database design.
 
-- 💻 Experienced with JavaScript, TypeScript, React, NestJS, and backend development.
+- 💻 Experienced with JavaScript, TypeScript, React, NestJS, Python, and backend development.
 - 🔭 Built practical applications for school assessment and church welfare management.
-- 🌱 Currently expanding my backend engineering skills with Go.
+- 🌱 Expanding my backend engineering skills with Go, Python (FastAPI), and TypeScript (NestJS).
 - 🎯 Interested in building reliable, scalable, and maintainable software.
 - 📍 Based in Ghana.
 
@@ -26,7 +26,7 @@ React · Tailwind CSS · Bootstrap
 
 **Backend Development**
 
-Node.js · NestJS · Express.js · FastAPI · Google Apps Script
+Node.js · NestJS · Express.js · FastAPI · Flask · Google Apps Script
 
 **Databases & Storage**
 
@@ -54,7 +54,7 @@ A desktop-based school assessment management application designed to help school
 - Local database storage using SQLite.
 - Google Sheets integration and synchronization.
 
-**Project Links:**
+**Project Links**
 - [View Source Code](https://github.com/ezekiel-t-nortey/assess-ported)
 - [Download Assess v1.0.0](https://github.com/ezekiel-t-nortey/assess-ported/releases/tag/v1.0.0)
 
@@ -73,12 +73,21 @@ A responsive web application developed to support church membership management, 
 
 ---
 
+## 🔨 Currently Building
+
+- **Inventory Management System** – Developing a backend application with Go.
+- **Student Portal API** – Building a student management backend with Python and FastAPI.
+- **E-commerce Backend** – Developing backend services with TypeScript and NestJS.
+
+---
+
 ## 📚 Currently Learning
 
 - Go backend engineering.
 - Building scalable backend applications.
 - Software architecture and design principles.
-- Improving problem-solving and system design skills.
+- Database design and optimization.
+- Problem-solving and system design.
 
 ---
 
@@ -90,4 +99,5 @@ A responsive web application developed to support church membership management, 
 I'm always interested in learning, collaborating, and building meaningful software.
 
 ---
+
 *Building practical software, one project at a time.*
