@@ -1,13 +1,13 @@
 # Hi, I'm Ezekiel Teye Nortey 👋
 
-### Junior Software Engineer | Full-Stack Developer
+### Junior Software Engineer | Backend & Full-Stack Development
 
 I'm a software developer passionate about building practical software solutions that solve real-world problems.
 
-I enjoy developing web applications, backend services, and desktop applications. I am particularly interested in backend engineering, software architecture, and building systems that make everyday work easier.
+I enjoy developing web applications, backend services, and desktop applications, with a particular interest in backend engineering, software architecture, API development, and database design.
 
-- 🔭 I have built applications for school assessment management and church welfare management.
-- 💻 I work with TypeScript, JavaScript, React, NestJS, and Python.
+- 💻 Experienced with JavaScript, TypeScript, React, NestJS, and backend development.
+- 🔭 Built practical applications for school assessment and church welfare management.
 - 🌱 Currently expanding my backend engineering skills with Go.
 - 🎯 Interested in building reliable, scalable, and maintainable software.
 - 📍 Based in Ghana.
@@ -17,36 +17,24 @@ I enjoy developing web applications, backend services, and desktop applications.
 ## 🛠️ Technologies & Tools
 
 **Languages**
-- JavaScript
-- TypeScript
-- Python
-- Go
-- HTML & CSS
 
-**Frontend**
-- React
-- Tailwind CSS
-- Bootstrap
+JavaScript · TypeScript · Python · Go · HTML · CSS
 
-**Backend**
-- Node.js
-- NestJS
-- Express.js
-- FastAPI
-- Google Apps Script
+**Frontend Development**
 
-**Databases**
-- SQLite
-- MySQL
-- MongoDB
-- Google Sheets
+React · Tailwind CSS · Bootstrap
+
+**Backend Development**
+
+Node.js · NestJS · Express.js · FastAPI · Google Apps Script
+
+**Databases & Storage**
+
+SQLite · MySQL · MongoDB · Google Sheets
 
 **Tools & Platforms**
-- Git
-- GitHub
-- Postman
-- Wails
-- Google APIs
+
+Git · GitHub · Postman · Wails · Google APIs
 
 ---
 
@@ -54,36 +42,29 @@ I enjoy developing web applications, backend services, and desktop applications.
 
 ### 1. Assess – School Assessment Management System
 
-A desktop application designed to help schools manage student records, academic results, and School-Based Assessment (SBA).
+A desktop-based school assessment management application designed to help schools manage student records, academic results, and School-Based Assessment (SBA).
 
-**Technologies:**
-- Go
-- React
-- TypeScript
-- SQLite
-- Wails
-- Google Sheets API
+**Technologies:** Go, React, TypeScript, SQLite, Wails, Google Sheets API.
 
-**Key Features:**
-- Student record management.
+**Key Features**
+- Student registration and record management.
 - Academic results management.
 - School-Based Assessment management.
-- Local data storage.
+- Term-based academic reporting.
+- Local database storage using SQLite.
 - Google Sheets integration and synchronization.
+
+**Project Links:**
+- [View Source Code](https://github.com/ezekiel-t-nortey/assess-ported)
+- [Download Assess v1.0.0](https://github.com/ezekiel-t-nortey/assess-ported/releases/tag/v1.0.0)
 
 ### 2. Church Welfare Management System
 
-A web-based application designed to support church membership management and welfare contribution tracking.
+A responsive web application developed to support church membership management, welfare scheme enrollment, and contribution tracking.
 
-**Technologies:**
-- JavaScript
-- Google Apps Script
-- HTML
-- CSS
-- Bootstrap
-- Google Sheets
+**Technologies:** JavaScript, Google Apps Script, HTML, CSS, Bootstrap, Google Sheets.
 
-**Key Features:**
+**Key Features**
 - Church member registration and management.
 - Welfare scheme enrollment.
 - Welfare contribution tracking.
@@ -96,14 +77,17 @@ A web-based application designed to support church membership management and wel
 
 - Go backend engineering.
 - Building scalable backend applications.
-- Software architecture and best practices.
-- Improving problem-solving skills.
+- Software architecture and design principles.
+- Improving problem-solving and system design skills.
 
 ---
 
 ## 📫 Let's Connect
 
-- **Email:** ezekieltnortey@gmail.com
+- **Email:** [ezekieltnortey@gmail.com](mailto:ezekieltnortey@gmail.com)
 - **GitHub:** [@ezekiel-t-nortey](https://github.com/ezekiel-t-nortey)
 
 I'm always interested in learning, collaborating, and building meaningful software.
+
+---
+*Building practical software, one project at a time.*
